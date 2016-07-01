@@ -1,5 +1,3 @@
-# SoftLeader Framework Starter
-
 ## Introduction
 
 An eclipse plugin to build softleader-framework project easier and faster
