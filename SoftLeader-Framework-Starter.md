@@ -17,7 +17,7 @@ An eclipse plugin to build softleader-framework project easier and faster
 
 If you find a bug in a project you’re using (and you don’t know how to fix it), have trouble following the documentation or have a question about the project – create an issue [here](https://github.com/softleader/softleader-framework-starter/issues)!
 
-### Contributing
+### Contributing your edits
 
 If you’re able to patch the bug or add the feature yourself, make a pull request with the code!
 
