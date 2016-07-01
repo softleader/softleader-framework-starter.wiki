@@ -1,7 +1,3 @@
-## Introduction
-
-An eclipse plugin to build softleader-framework project easier and faster
-
 ## Getting Started
 
 1. Download the latest version from [releases page](https://github.com/softleader/softleader-framework-starter/releases)
