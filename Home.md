@@ -20,3 +20,7 @@ If you’re able to patch the bug or add the feature yourself, make a pull reque
 1. Fork the repository.
 2. Clone it locally.
 3. Create a branch for your edits.
+
+### Documentation
+
+[Eclipse Starter](https://github.com/softleader/softleader-framework-docs/blob/master/docs/eclipse-starter.md)
