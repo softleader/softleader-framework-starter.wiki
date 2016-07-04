@@ -21,6 +21,6 @@ If you’re able to patch the bug or add the feature yourself, make a pull reque
 2. Clone it locally.
 3. Create a branch for your edits.
 
-### Documentation
+## Documentation
 
 [Eclipse Starter](https://github.com/softleader/softleader-framework-docs/blob/master/docs/eclipse-starter.md)
