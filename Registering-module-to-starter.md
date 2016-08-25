@@ -1,4 +1,8 @@
-- 準備描述 module 的 json
+準備下列資訊給 RD 成員, 或開一張 [Issue](https://github.com/softleader/softleader-framework-starter/issues), 即可將你的核心專案註冊到 SoftLeader Starter 中
+
+### Describe module
+
+會需要一個 JSON 用來描述你的 module
 
 ```json
 {
@@ -29,7 +33,9 @@
 }
 ```
 
-| name | 說明 |
+#### 格式說明
+
+| Name | Value |
 |------|-----|
 | `artifact` | 唯一值不能重複, pattern為: `{groupId}:{artifactId}` |
 | `dirs` | 當 eclipse 建立專案時, 要被建立的資料夾路徑, 通常會使用在開一個空的資料夾 |
@@ -45,4 +51,12 @@
 | `path` | 程式碼位置, 可以是一個檔案或一個資料夾, 如果是一個資料夾則期下所有檔案都會自動被載入 |
 | `entryName` | 當`path`是一的檔案時才會且必須參考, 是在定義放入壓縮檔中的路徑及名稱 |
 
-- 將上述 json 及其 `sources` 中定義的程式碼提供給 `matt.ho@softleader.com.tw` 或開一張 [Issue](https://github.com/softleader/softleader-framework-starter/issues)
+### Keyword
+
+在任何`路徑`或是`程式碼`中, 支援以下 keyword 轉換
+
+| Keyword | 說明 |
+|---------|------|
+| `{pkgPath}` | 使用者所輸入的 package, 並將`.`取代成`/`, 如 `tw/com/softleader` |
+| `{pkg}` | 使用者所輸入的 package, 如 `tw.com.softleader` |
+| `{pj}` | 使用者所輸入的 project name |
