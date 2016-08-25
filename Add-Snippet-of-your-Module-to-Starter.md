@@ -24,8 +24,7 @@
             "appendDefaultRoot": true,
             "entryName": null,
             "fullPath": "null/softleader-data-jpa",
-            "path": "/softleader-data-jpa",
-            "root": null
+            "path": "/softleader-data-jpa"
         }
     ]
 }
