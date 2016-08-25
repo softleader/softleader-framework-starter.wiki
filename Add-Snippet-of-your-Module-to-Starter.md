@@ -21,7 +21,7 @@
     ],
     "sources": [
         {
-            "appendDefaultRoot": true,
+            "appendDefaultRoot": 1,
             "entryName": null,
             "fullPath": "null/softleader-data-jpa",
             "path": "/softleader-data-jpa"
