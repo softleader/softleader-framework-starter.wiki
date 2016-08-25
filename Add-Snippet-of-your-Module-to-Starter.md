@@ -33,7 +33,6 @@
 
 | name | 說明 |
 |------|-----|
-
 | `artifact` | 唯一值不能重複, pattern為: `{groupId}:{artifactId}` |
 | `dirs` | 當 eclipse 建立專案時, 要被建立的資料夾路徑, 通常會使用在開一個空的資料夾 |
 | `rootConfigs` | 會被加到`WebApplicationInitializer.getRootConfigClasses()`中的文字 |
