@@ -1,4 +1,4 @@
-準備下列資訊給 RD 成員, 或開一張 [Issue](https://github.com/softleader/softleader-framework-starter/issues), 即可將你的核心專案註冊到 SoftLeader Starter 中
+準備下列資訊及程式碼, 提供給 RD 成員, 或開一張 [Issue](https://github.com/softleader/softleader-framework-starter/issues), 即可將你的核心專案註冊到 SoftLeader Starter 中
 
 ### Describe module
 
@@ -60,3 +60,13 @@
 | `{pkgPath}` | 使用者所輸入的 package, 並將`.`取代成`/`, 如 `tw/com/softleader` |
 | `{pkg}` | 使用者所輸入的 package, 如 `tw.com.softleader` |
 | `{pj}` | 使用者所輸入的 project name |
+
+如你的程式碼 package 可以寫:
+
+```java
+package {pkgPath}.config;
+
+public class SomeJava {
+    // ...
+}
+```
