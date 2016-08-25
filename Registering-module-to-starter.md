@@ -64,9 +64,21 @@
 如你的程式碼 package 可以寫:
 
 ```java
-package {pkgPath}.config;
+package {pkg}.config;
 
-public class SomeJava {
+public class SomeConfig {
     // ...
 }
+```
+
+而`SomeConfig`則可以被放在
+
+```
+.
+└── src
+    └── main
+        └── java
+            └── {pkgPath}
+                └── config
+                    └── SomeConfig.java
 ```
