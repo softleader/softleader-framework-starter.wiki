@@ -45,4 +45,4 @@
 | `path` | 程式碼位置, 可以是一個檔案或一個資料夾, 如果是一個資料夾則期下所有檔案都會自動被載入 |
 | `entryName` | 當`path`是一的檔案時才會且必須參考, 是在定義放入壓縮檔中的路徑及名稱 |
 
-- 將 `sources` 中定義的程式碼及 json 物件提供給 `matt.ho@softleader.com.tw`
+- 將 `sources` 中定義的程式碼及 json 物件提供給 `matt.ho@softleader.com.tw` 或開一張 [Issue](https://github.com/softleader/softleader-framework-starter/issues)
