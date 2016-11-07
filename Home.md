@@ -1,9 +1,8 @@
 ## Getting Started
 
-1. Download the latest version from [releases page](https://github.com/softleader/softleader-framework-starter/releases)
-3. Copy jar into `${ECLIPSE_HOME}/../dropins`
-4. Restart your Eclipse
-5. File > New > Other > SoftLeader
+1. Open Eclipse
+2. Help > Install New Software, then Add 
+3. `http://support.softleader.com.tw/starter/update`
 
 > Requires eclipse 4.x+ with maven plugin installed
 
