@@ -13,6 +13,6 @@
 
 If you find a bug in a project you’re using (and you don’t know how to fix it), have trouble following the documentation or have a question about the project – create an issue [here](https://github.com/softleader/softleader-framework-starter/issues)!
 
-### Contribute your snippets to demo packages
+### Contribute your snippets to demo package
 
 You can find more details here: [softleader-framework-starter-snippets](https://github.com/softleader/softleader-framework-starter-snippets)
