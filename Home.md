@@ -1,8 +1,7 @@
 ## Getting Started
 
 1. Open Eclipse
-2. Help > Install New Software, then Add 
-3. `http://support.softleader.com.tw/starter/update`
+2. Help > Install New Software, then Add: `http://support.softleader.com.tw/starter/update`
 
 > Requires eclipse 4.x+ with maven plugin installed
 
